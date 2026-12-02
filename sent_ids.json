@@ -1,125 +1,5 @@
 [
   {
-    "id": "2610.33435",
-    "type": "paper",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "2610.35840",
-    "type": "paper",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "2610.34684",
-    "type": "paper",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "2610.31309",
-    "type": "paper",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "2610.35542",
-    "type": "paper",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "https://github.com/ollama/ollama/releases/tag/v0.40.12",
-    "type": "release",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.312",
-    "type": "release",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "https://huggingface.co/blog/LiquidAI/lfm3",
-    "type": "blog",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "https://huggingface.co/blog/allenai/novelty-bench",
-    "type": "blog",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-    "type": "community",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "https://www.anthropic.com/research/early-progress-drug-development",
-    "type": "community",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36019",
-    "type": "community",
-    "date": "2026-10-28"
-  },
-  {
-    "id": "2610.36890",
-    "type": "paper",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "2610.37231",
-    "type": "paper",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "2610.36267",
-    "type": "paper",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "2610.37364",
-    "type": "paper",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "2610.37358",
-    "type": "paper",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.912-beta",
-    "type": "release",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B",
-    "type": "release",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
-    "type": "release",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "type": "release",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
-    "type": "blog",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36132",
-    "type": "community",
-    "date": "2026-10-29"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=36137",
-    "type": "community",
-    "date": "2026-10-29"
-  },
-  {
     "id": "2610.42128",
     "type": "paper",
     "date": "2026-11-04"
@@ -1183,5 +1063,90 @@
     "id": "https://news.hada.io/topic?id=37871",
     "type": "community",
     "date": "2026-11-27"
+  },
+  {
+    "id": "2611.41409",
+    "type": "paper",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "2611.40240",
+    "type": "paper",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "2611.40289",
+    "type": "paper",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "2611.41554",
+    "type": "paper",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "2611.40952",
+    "type": "paper",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "type": "release",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+    "type": "release",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta",
+    "type": "release",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "type": "release",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+    "type": "release",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "type": "blog",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "type": "blog",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/autofa",
+    "type": "blog",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50718402",
+    "type": "community",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50717029",
+    "type": "community",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38162",
+    "type": "community",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38118",
+    "type": "community",
+    "date": "2026-12-02"
   }
 ]
