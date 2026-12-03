@@ -1148,5 +1148,90 @@
     "id": "https://news.hada.io/topic?id=38118",
     "type": "community",
     "date": "2026-12-02"
+  },
+  {
+    "id": "2612.02432",
+    "type": "paper",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "2612.01572",
+    "type": "paper",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "2612.00868",
+    "type": "paper",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "2611.41388",
+    "type": "paper",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "2612.01389",
+    "type": "paper",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://huggingface.co/Amazon-FMR/Ergo",
+    "type": "release",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+    "type": "release",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://huggingface.co/LumineResearch/Lumine2",
+    "type": "release",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+    "type": "release",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmoweb2",
+    "type": "blog",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "type": "blog",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "type": "blog",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38206",
+    "type": "community",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50735572",
+    "type": "community",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50726701",
+    "type": "community",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50733215",
+    "type": "community",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50733838",
+    "type": "community",
+    "date": "2026-12-03"
   }
 ]
