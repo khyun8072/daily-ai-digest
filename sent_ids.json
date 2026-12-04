@@ -1233,5 +1233,95 @@
     "id": "https://news.ycombinator.com/item?id=50733838",
     "type": "community",
     "date": "2026-12-03"
+  },
+  {
+    "id": "2612.03806",
+    "type": "paper",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2612.03359",
+    "type": "paper",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2612.03251",
+    "type": "paper",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2612.03302",
+    "type": "paper",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2612.04106",
+    "type": "paper",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+    "type": "release",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "type": "release",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+    "type": "release",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.0",
+    "type": "release",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+    "type": "release",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "type": "blog",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmo3",
+    "type": "blog",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://openai.com/index/how-we-measure-alignment",
+    "type": "blog",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50749376",
+    "type": "community",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50751970",
+    "type": "community",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50747624",
+    "type": "community",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50748168",
+    "type": "community",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38258",
+    "type": "community",
+    "date": "2026-12-04"
   }
 ]
