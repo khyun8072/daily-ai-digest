@@ -1,1 +1,1242 @@
-[{"id": "2611.12180", "type": "paper", "date": "2026-11-11"}, {"id": "2611.11031", "type": "paper", "date": "2026-11-11"}, {"id": "2611.12296", "type": "paper", "date": "2026-11-11"}, {"id": "2611.11079", "type": "paper", "date": "2026-11-11"}, {"id": "2611.11346", "type": "paper", "date": "2026-11-11"}, {"id": "https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16", "type": "release", "date": "2026-11-11"}, {"id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.916-beta", "type": "release", "date": "2026-11-11"}, {"id": "https://github.com/ollama/ollama/releases/tag/v0.40.16", "type": "release", "date": "2026-11-11"}, {"id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321", "type": "release", "date": "2026-11-11"}, {"id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.7.7", "type": "release", "date": "2026-11-11"}, {"id": "https://huggingface.co/blog/decision", "type": "blog", "date": "2026-11-11"}, {"id": "https://huggingface.co/blog/amazon/higher-order-pruning-experts", "type": "blog", "date": "2026-11-11"}, {"id": "https://toss.tech/article/taste", "type": "blog", "date": "2026-11-11"}, {"id": "https://toss.tech/article/agent-platform-foundation", "type": "blog", "date": "2026-11-11"}, {"id": "https://news.ycombinator.com/item?id=50436640", "type": "community", "date": "2026-11-11"}, {"id": "2611.09501", "type": "community", "date": "2026-11-11"}, {"id": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "type": "community", "date": "2026-11-11"}, {"id": "https://news.hada.io/topic?id=36924", "type": "community", "date": "2026-11-11"}, {"id": "https://news.hada.io/topic?id=36894", "type": "community", "date": "2026-11-11"}, {"id": "2611.13539", "type": "paper", "date": "2026-11-12"}, {"id": "2611.13797", "type": "paper", "date": "2026-11-12"}, {"id": "2611.13675", "type": "paper", "date": "2026-11-12"}, {"id": "2611.13178", "type": "paper", "date": "2026-11-12"}, {"id": "2611.13410", "type": "paper", "date": "2026-11-12"}, {"id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.917-beta", "type": "release", "date": "2026-11-12"}, {"id": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.0", "type": "release", "date": "2026-11-12"}, {"id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.0", "type": "release", "date": "2026-11-12"}, {"id": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc0", "type": "release", "date": "2026-11-12"}, {"id": "https://huggingface.co/blog/token-pooling", "type": "blog", "date": "2026-11-12"}, {"id": "https://huggingface.co/blog/qvac/botpsy", "type": "blog", "date": "2026-11-12"}, {"id": "https://github.com/huawei-csl/MACaQ", "type": "community", "date": "2026-11-12"}, {"id": "https://news.hada.io/topic?id=36935", "type": "community", "date": "2026-11-12"}, {"id": "https://news.ycombinator.com/item?id=50456791", "type": "community", "date": "2026-11-12"}, {"id": "https://news.ycombinator.com/item?id=50458900", "type": "community", "date": "2026-11-12"}, {"id": "https://news.hada.io/topic?id=36950", "type": "community", "date": "2026-11-12"}, {"id": "2609.04961", "type": "paper", "date": "2026-11-13"}, {"id": "2611.13069", "type": "paper", "date": "2026-11-13"}, {"id": "2608.22237", "type": "paper", "date": "2026-11-13"}, {"id": "2611.14469", "type": "paper", "date": "2026-11-13"}, {"id": "2611.14418", "type": "paper", "date": "2026-11-13"}, {"id": "https://huggingface.co/meituan-longcat/LongCat-2.5", "type": "release", "date": "2026-11-13"}, {"id": "https://huggingface.co/Cactus-Compute/mirage", "type": "release", "date": "2026-11-13"}, {"id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-typesafe%3D%3D0.1.0", "type": "release", "date": "2026-11-13"}, {"id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323", "type": "release", "date": "2026-11-13"}, {"id": "https://github.com/openai/openai-python/releases/tag/v3.50.0", "type": "release", "date": "2026-11-13"}, {"id": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite", "type": "blog", "date": "2026-11-13"}, {"id": "https://huggingface.co/blog/3d-lora-finetuning", "type": "blog", "date": "2026-11-13"}, {"id": "https://news.hada.io/topic?id=37011", "type": "community", "date": "2026-11-13"}, {"id": "https://github.com/hyperionaidev/smolmaxxing/", "type": "community", "date": "2026-11-13"}, {"id": "https://news.ycombinator.com/item?id=50471431", "type": "community", "date": "2026-11-13"}, {"id": "https://news.hada.io/topic?id=37034", "type": "community", "date": "2026-11-13"}, {"id": "2611.16404", "type": "paper", "date": "2026-11-16"}, {"id": "2611.16395", "type": "paper", "date": "2026-11-16"}, {"id": "2611.16405", "type": "paper", "date": "2026-11-16"}, {"id": "2611.15445", "type": "paper", "date": "2026-11-16"}, {"id": "2611.16795", "type": "paper", "date": "2026-11-16"}, {"id": "2611.14320", "type": "paper", "date": "2026-11-16"}, {"id": "https://huggingface.co/blog/ggml-org/llama-cpp-v1", "type": "release", "date": "2026-11-16"}, {"id": "https://github.com/huggingface/transformers/releases/tag/v5.23.0", "type": "release", "date": "2026-11-16"}, {"id": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings", "type": "community", "date": "2026-11-16"}, {"id": "https://operator0x.com/field-notes/qwen-conversation-state-space/", "type": "community", "date": "2026-11-16"}, {"id": "https://github.com/ggml-org/ggml/releases/tag/v1.0.0", "type": "community", "date": "2026-11-16"}, {"id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/", "type": "community", "date": "2026-11-16"}, {"id": "2611.17921", "type": "paper", "date": "2026-11-17"}, {"id": "2611.17814", "type": "paper", "date": "2026-11-17"}, {"id": "2611.18482", "type": "paper", "date": "2026-11-17"}, {"id": "2611.18516", "type": "paper", "date": "2026-11-17"}, {"id": "2611.18244", "type": "paper", "date": "2026-11-17"}, {"id": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0", "type": "release", "date": "2026-11-17"}, {"id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.918-beta", "type": "release", "date": "2026-11-17"}, {"id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326", "type": "release", "date": "2026-11-17"}, {"id": "https://github.com/openai/openai-python/releases/tag/v3.52.0", "type": "release", "date": "2026-11-17"}, {"id": "https://huggingface.co/blog/openrouter", "type": "blog", "date": "2026-11-17"}, {"id": "https://news.ycombinator.com/item?id=50513215", "type": "community", "date": "2026-11-17"}, {"id": "https://news.ycombinator.com/item?id=50507303", "type": "community", "date": "2026-11-17"}, {"id": "https://news.ycombinator.com/item?id=50520270", "type": "community", "date": "2026-11-17"}, {"id": "https://news.hada.io/topic?id=37237", "type": "community", "date": "2026-11-17"}, {"id": "2611.20448", "type": "paper", "date": "2026-11-18"}, {"id": "2611.20721", "type": "paper", "date": "2026-11-18"}, {"id": "2611.20758", "type": "paper", "date": "2026-11-18"}, {"id": "2611.20771", "type": "paper", "date": "2026-11-18"}, {"id": "2611.20378", "type": "paper", "date": "2026-11-18"}, {"id": "https://huggingface.co/sensenova/SenseNova-Loop-9B", "type": "release", "date": "2026-11-18"}, {"id": "https://huggingface.co/KORMo-VL/KORMo-Web-11B", "type": "release", "date": "2026-11-18"}, {"id": "https://github.com/openai/openai-python/releases/tag/v3.53.0", "type": "release", "date": "2026-11-18"}, {"id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327", "type": "release", "date": "2026-11-18"}, {"id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.2", "type": "release", "date": "2026-11-18"}, {"id": "https://openai.com/index/introducing-gpt-6-2-astra-sol", "type": "blog", "date": "2026-11-18"}, {"id": "https://toss.tech/article/training-serving-skew", "type": "blog", "date": "2026-11-18"}, {"id": "https://toss.tech/article/targeting-model-automation", "type": "blog", "date": "2026-11-18"}, {"id": "https://news.hada.io/topic?id=37262", "type": "community", "date": "2026-11-18"}, {"id": "https://news.ycombinator.com/item?id=50532191", "type": "community", "date": "2026-11-18"}, {"id": "https://news.ycombinator.com/item?id=50529612", "type": "community", "date": "2026-11-18"}, {"id": "2611.22838", "type": "paper", "date": "2026-11-19"}, {"id": "2611.21920", "type": "paper", "date": "2026-11-19"}, {"id": "2611.22509", "type": "paper", "date": "2026-11-19"}, {"id": "2611.22597", "type": "paper", "date": "2026-11-19"}, {"id": "2611.22334", "type": "paper", "date": "2026-11-19"}, {"id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.919-beta", "type": "release", "date": "2026-11-19"}, {"id": "https://huggingface.co/tencent/Hy4-flash", "type": "release", "date": "2026-11-19"}, {"id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.2", "type": "release", "date": "2026-11-19"}, {"id": "https://github.com/openai/openai-python/releases/tag/v3.55.0", "type": "release", "date": "2026-11-19"}, {"id": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin", "type": "blog", "date": "2026-11-19"}, {"id": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering", "type": "blog", "date": "2026-11-19"}, {"id": "https://news.ycombinator.com/item?id=50540178", "type": "community", "date": "2026-11-19"}, {"id": "https://news.ycombinator.com/item?id=50549438", "type": "community", "date": "2026-11-19"}, {"id": "https://news.ycombinator.com/item?id=50543989", "type": "community", "date": "2026-11-19"}, {"id": "https://news.hada.io/topic?id=37359", "type": "community", "date": "2026-11-19"}, {"id": "https://news.hada.io/topic?id=37362", "type": "community", "date": "2026-11-19"}, {"id": "2611.24283", "type": "paper", "date": "2026-11-20"}, {"id": "2611.23606", "type": "paper", "date": "2026-11-20"}, {"id": "2611.23710", "type": "paper", "date": "2026-11-20"}, {"id": "2611.23388", "type": "paper", "date": "2026-11-20"}, {"id": "2611.24849", "type": "paper", "date": "2026-11-20"}, {"id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.920-beta", "type": "release", "date": "2026-11-20"}, {"id": "https://huggingface.co/briaai/RMBG-3.0", "type": "release", "date": "2026-11-20"}, {"id": "https://huggingface.co/Edge0/Edge0-145B-NVFP4", "type": "release", "date": "2026-11-20"}, {"id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.4", "type": "release", "date": "2026-11-20"}, {"id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329", "type": "release", "date": "2026-11-20"}, {"id": "https://huggingface.co/blog/moe-expert-streaming", "type": "blog", "date": "2026-11-20"}, {"id": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time", "type": "blog", "date": "2026-11-20"}, {"id": "https://www.anthropic.com/research/claude-black-hole-physics", "type": "blog", "date": "2026-11-20"}, {"id": "https://news.hada.io/topic?id=37415", "type": "community", "date": "2026-11-20"}, {"id": "https://news.ycombinator.com/item?id=50552424", "type": "community", "date": "2026-11-20"}, {"id": "https://news.ycombinator.com/item?id=50561508", "type": "community", "date": "2026-11-20"}, {"id": "https://news.ycombinator.com/item?id=50564159", "type": "community", "date": "2026-11-20"}, {"id": "2611.30662", "type": "paper", "date": "2026-11-25"}, {"id": "2611.28645", "type": "paper", "date": "2026-11-25"}, {"id": "2611.29613", "type": "paper", "date": "2026-11-25"}, {"id": "2611.30069", "type": "paper", "date": "2026-11-25"}, {"id": "2611.26863", "type": "paper", "date": "2026-11-25"}, {"id": "https://huggingface.co/thinkingmachines/Inkling-2-Mini", "type": "release", "date": "2026-11-25"}, {"id": "https://github.com/huggingface/transformers/releases/tag/v5.24.0", "type": "release", "date": "2026-11-25"}, {"id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta", "type": "release", "date": "2026-11-25"}, {"id": "https://github.com/ollama/ollama/releases/tag/v0.40.18", "type": "release", "date": "2026-11-25"}, {"id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331", "type": "release", "date": "2026-11-25"}, {"id": "https://huggingface.co/blog/harness-adapters-at-scale", "type": "blog", "date": "2026-11-25"}, {"id": "https://huggingface.co/blog/agentic-evals", "type": "blog", "date": "2026-11-25"}, {"id": "https://huggingface.co/blog/XijieGong/loop-behind-rethinking-where-extra-loops-pay-off-i", "type": "blog", "date": "2026-11-25"}, {"id": "https://toss.tech/article/multi-task-learning-in-finance", "type": "korea_blog", "date": "2026-11-25"}, {"id": "https://news.ycombinator.com/item?id=50633922", "type": "community", "date": "2026-11-25"}, {"id": "https://news.ycombinator.com/item?id=50629962", "type": "community", "date": "2026-11-25"}, {"id": "https://news.ycombinator.com/item?id=50627340", "type": "community", "date": "2026-11-25"}, {"id": "https://news.ycombinator.com/item?id=50629231", "type": "community", "date": "2026-11-25"}, {"id": "https://news.hada.io/topic?id=37745", "type": "community", "date": "2026-11-25"}, {"id": "2611.32590", "type": "paper", "date": "2026-11-26"}, {"id": "2611.32855", "type": "paper", "date": "2026-11-26"}, {"id": "2611.32125", "type": "paper", "date": "2026-11-26"}, {"id": "2611.32439", "type": "paper", "date": "2026-11-26"}, {"id": "2611.32918", "type": "paper", "date": "2026-11-26"}, {"id": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF", "type": "release", "date": "2026-11-26"}, {"id": "https://huggingface.co/KRAFTON/Raon-1-mini", "type": "release", "date": "2026-11-26"}, {"id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta", "type": "release", "date": "2026-11-26"}, {"id": "https://github.com/huggingface/transformers/releases/tag/v5.24.1", "type": "release", "date": "2026-11-26"}, {"id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332", "type": "release", "date": "2026-11-26"}, {"id": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb", "type": "blog", "date": "2026-11-26"}, {"id": "https://openai.com/business/customer-stories/ifood", "type": "blog", "date": "2026-11-26"}, {"id": "https://news.ycombinator.com/item?id=50635783", "type": "community", "date": "2026-11-26"}, {"id": "https://news.hada.io/topic?id=37749", "type": "community", "date": "2026-11-26"}, {"id": "https://news.ycombinator.com/item?id=50648823", "type": "community", "date": "2026-11-26"}, {"id": "https://news.ycombinator.com/item?id=50601280", "type": "community", "date": "2026-11-26"}, {"id": "https://news.hada.io/topic?id=37778", "type": "community", "date": "2026-11-26"}, {"id": "2611.33653", "type": "paper", "date": "2026-11-27"}, {"id": "2611.34436", "type": "paper", "date": "2026-11-27"}, {"id": "2611.34083", "type": "paper", "date": "2026-11-27"}, {"id": "2611.34402", "type": "paper", "date": "2026-11-27"}, {"id": "2611.34579", "type": "paper", "date": "2026-11-27"}, {"id": "https://huggingface.co/llamaindex/OCRia-nano-1", "type": "release", "date": "2026-11-27"}, {"id": "https://github.com/openai/openai-python/releases/tag/v3.60.0", "type": "release", "date": "2026-11-27"}, {"id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5", "type": "release", "date": "2026-11-27"}, {"id": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B", "type": "release", "date": "2026-11-27"}, {"id": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin", "type": "blog", "date": "2026-11-27"}, {"id": "https://huggingface.co/blog/training-swarms", "type": "blog", "date": "2026-11-27"}, {"id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench", "type": "blog", "date": "2026-11-27"}, {"id": "https://news.ycombinator.com/item?id=50657265", "type": "community", "date": "2026-11-27"}, {"id": "https://news.hada.io/topic?id=37850", "type": "community", "date": "2026-11-27"}, {"id": "https://news.ycombinator.com/item?id=50660180", "type": "community", "date": "2026-11-27"}, {"id": "https://news.ycombinator.com/item?id=50652184", "type": "community", "date": "2026-11-27"}, {"id": "https://news.hada.io/topic?id=37871", "type": "community", "date": "2026-11-27"}, {"id": "2611.41409", "type": "paper", "date": "2026-12-02"}, {"id": "2611.40240", "type": "paper", "date": "2026-12-02"}, {"id": "2611.40289", "type": "paper", "date": "2026-12-02"}, {"id": "2611.41554", "type": "paper", "date": "2026-12-02"}, {"id": "2611.40952", "type": "paper", "date": "2026-12-02"}, {"id": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF", "type": "release", "date": "2026-12-02"}, {"id": "https://github.com/huggingface/transformers/releases/tag/v5.25.0", "type": "release", "date": "2026-12-02"}, {"id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta", "type": "release", "date": "2026-12-02"}, {"id": "https://huggingface.co/ibm-granite/granite-docling-v2-2b", "type": "release", "date": "2026-12-02"}, {"id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334", "type": "release", "date": "2026-12-02"}, {"id": "https://huggingface.co/blog/allenai/dr-tulu2", "type": "blog", "date": "2026-12-02"}, {"id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026", "type": "blog", "date": "2026-12-02"}, {"id": "https://huggingface.co/blog/nvidia/autofa", "type": "blog", "date": "2026-12-02"}, {"id": "https://news.ycombinator.com/item?id=50718402", "type": "community", "date": "2026-12-02"}, {"id": "https://news.ycombinator.com/item?id=50717029", "type": "community", "date": "2026-12-02"}, {"id": "https://news.hada.io/topic?id=38162", "type": "community", "date": "2026-12-02"}, {"id": "https://news.hada.io/topic?id=38118", "type": "community", "date": "2026-12-02"}, {"id": "2612.02432", "type": "paper", "date": "2026-12-03"}, {"id": "2612.01572", "type": "paper", "date": "2026-12-03"}, {"id": "2612.00868", "type": "paper", "date": "2026-12-03"}, {"id": "2611.41388", "type": "paper", "date": "2026-12-03"}, {"id": "2612.01389", "type": "paper", "date": "2026-12-03"}, {"id": "https://huggingface.co/Amazon-FMR/Ergo", "type": "release", "date": "2026-12-03"}, {"id": "https://github.com/huggingface/transformers/releases/tag/v5.25.1", "type": "release", "date": "2026-12-03"}, {"id": "https://huggingface.co/LumineResearch/Lumine2", "type": "release", "date": "2026-12-03"}, {"id": "https://github.com/openai/openai-python/releases/tag/v3.62.0", "type": "release", "date": "2026-12-03"}, {"id": "https://huggingface.co/blog/allenai/molmoweb2", "type": "blog", "date": "2026-12-03"}, {"id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual", "type": "blog", "date": "2026-12-03"}, {"id": "https://openai.com/index/the-demand-for-frontier-intelligence", "type": "blog", "date": "2026-12-03"}, {"id": "https://news.hada.io/topic?id=38206", "type": "community", "date": "2026-12-03"}, {"id": "https://news.ycombinator.com/item?id=50735572", "type": "community", "date": "2026-12-03"}, {"id": "https://news.ycombinator.com/item?id=50726701", "type": "community", "date": "2026-12-03"}, {"id": "https://news.ycombinator.com/item?id=50733215", "type": "community", "date": "2026-12-03"}, {"id": "https://news.ycombinator.com/item?id=50733838", "type": "community", "date": "2026-12-03"}, {"id": "2612.03806", "type": "paper", "date": "2026-12-04"}, {"id": "2612.03359", "type": "paper", "date": "2026-12-04"}, {"id": "2612.03251", "type": "paper", "date": "2026-12-04"}, {"id": "2612.03302", "type": "paper", "date": "2026-12-04"}, {"id": "2612.04106", "type": "paper", "date": "2026-12-04"}, {"id": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B", "type": "release", "date": "2026-12-04"}, {"id": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B", "type": "release", "date": "2026-12-04"}, {"id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336", "type": "release", "date": "2026-12-04"}, {"id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.0", "type": "release", "date": "2026-12-04"}, {"id": "https://github.com/openai/openai-python/releases/tag/v3.63.0", "type": "release", "date": "2026-12-04"}, {"id": "https://huggingface.co/blog/qvac/visionpsy2-blog", "type": "blog", "date": "2026-12-04"}, {"id": "https://huggingface.co/blog/allenai/molmo3", "type": "blog", "date": "2026-12-04"}, {"id": "https://openai.com/index/how-we-measure-alignment", "type": "blog", "date": "2026-12-04"}, {"id": "https://news.ycombinator.com/item?id=50749376", "type": "community", "date": "2026-12-04"}, {"id": "https://news.ycombinator.com/item?id=50751970", "type": "community", "date": "2026-12-04"}, {"id": "https://news.ycombinator.com/item?id=50747624", "type": "community", "date": "2026-12-04"}, {"id": "https://news.ycombinator.com/item?id=50748168", "type": "community", "date": "2026-12-04"}, {"id": "https://news.hada.io/topic?id=38258", "type": "community", "date": "2026-12-04"}, {"id": "2612.10396", "type": "paper", "date": "2026-12-09"}, {"id": "2612.09884", "type": "paper", "date": "2026-12-09"}, {"id": "2612.10866", "type": "paper", "date": "2026-12-09"}, {"id": "2612.11176", "type": "paper", "date": "2026-12-09"}, {"id": "2612.08742", "type": "paper", "date": "2026-12-09"}, {"id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta", "type": "release", "date": "2026-12-09"}, {"id": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0", "type": "release", "date": "2026-12-09"}, {"id": "https://huggingface.co/Qwen/Qwen4-35B-A3B", "type": "release", "date": "2026-12-09"}, {"id": "https://github.com/huggingface/transformers/releases/tag/v5.27.0", "type": "release", "date": "2026-12-09"}, {"id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340", "type": "release", "date": "2026-12-09"}, {"id": "https://huggingface.co/blog/allenai/specter3", "type": "blog", "date": "2026-12-09"}, {"id": "https://huggingface.co/blog/harness-adapters-for-all", "type": "blog", "date": "2026-12-09"}, {"id": "https://news.ycombinator.com/item?id=50806994", "type": "community", "date": "2026-12-09"}, {"id": "https://news.ycombinator.com/item?id=50810899", "type": "community", "date": "2026-12-09"}, {"id": "https://news.ycombinator.com/item?id=50810966", "type": "community", "date": "2026-12-09"}, {"id": "https://news.ycombinator.com/item?id=50805459", "type": "community", "date": "2026-12-09"}, {"id": "https://news.hada.io/topic?id=38596", "type": "community", "date": "2026-12-09"}]
+[
+  {
+    "id": "2611.12180",
+    "type": "paper",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "2611.11031",
+    "type": "paper",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "2611.12296",
+    "type": "paper",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "2611.11079",
+    "type": "paper",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "2611.11346",
+    "type": "paper",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16",
+    "type": "release",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.916-beta",
+    "type": "release",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://github.com/ollama/ollama/releases/tag/v0.40.16",
+    "type": "release",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
+    "type": "release",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.7.7",
+    "type": "release",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://huggingface.co/blog/decision",
+    "type": "blog",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+    "type": "blog",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://toss.tech/article/taste",
+    "type": "blog",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://toss.tech/article/agent-platform-foundation",
+    "type": "blog",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50436640",
+    "type": "community",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "2611.09501",
+    "type": "community",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "type": "community",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=36924",
+    "type": "community",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=36894",
+    "type": "community",
+    "date": "2026-11-11"
+  },
+  {
+    "id": "2611.13539",
+    "type": "paper",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "2611.13797",
+    "type": "paper",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "2611.13675",
+    "type": "paper",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "2611.13178",
+    "type": "paper",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "2611.13410",
+    "type": "paper",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.917-beta",
+    "type": "release",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.0",
+    "type": "release",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.0",
+    "type": "release",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc0",
+    "type": "release",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://huggingface.co/blog/token-pooling",
+    "type": "blog",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://huggingface.co/blog/qvac/botpsy",
+    "type": "blog",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://github.com/huawei-csl/MACaQ",
+    "type": "community",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=36935",
+    "type": "community",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50456791",
+    "type": "community",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50458900",
+    "type": "community",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=36950",
+    "type": "community",
+    "date": "2026-11-12"
+  },
+  {
+    "id": "2609.04961",
+    "type": "paper",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "2611.13069",
+    "type": "paper",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "2608.22237",
+    "type": "paper",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "2611.14469",
+    "type": "paper",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "2611.14418",
+    "type": "paper",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+    "type": "release",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://huggingface.co/Cactus-Compute/mirage",
+    "type": "release",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-typesafe%3D%3D0.1.0",
+    "type": "release",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
+    "type": "release",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.50.0",
+    "type": "release",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+    "type": "blog",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://huggingface.co/blog/3d-lora-finetuning",
+    "type": "blog",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37011",
+    "type": "community",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://github.com/hyperionaidev/smolmaxxing/",
+    "type": "community",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50471431",
+    "type": "community",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37034",
+    "type": "community",
+    "date": "2026-11-13"
+  },
+  {
+    "id": "2611.16404",
+    "type": "paper",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "2611.16395",
+    "type": "paper",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "2611.16405",
+    "type": "paper",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "2611.15445",
+    "type": "paper",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "2611.16795",
+    "type": "paper",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "2611.14320",
+    "type": "paper",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+    "type": "release",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "https://github.com/huggingface/transformers/releases/tag/v5.23.0",
+    "type": "release",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "type": "community",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "https://operator0x.com/field-notes/qwen-conversation-state-space/",
+    "type": "community",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "https://github.com/ggml-org/ggml/releases/tag/v1.0.0",
+    "type": "community",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+    "type": "community",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "2611.17921",
+    "type": "paper",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "2611.17814",
+    "type": "paper",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "2611.18482",
+    "type": "paper",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "2611.18516",
+    "type": "paper",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "2611.18244",
+    "type": "paper",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "type": "release",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.918-beta",
+    "type": "release",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
+    "type": "release",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.52.0",
+    "type": "release",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "https://huggingface.co/blog/openrouter",
+    "type": "blog",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50513215",
+    "type": "community",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50507303",
+    "type": "community",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50520270",
+    "type": "community",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37237",
+    "type": "community",
+    "date": "2026-11-17"
+  },
+  {
+    "id": "2611.20448",
+    "type": "paper",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "2611.20721",
+    "type": "paper",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "2611.20758",
+    "type": "paper",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "2611.20771",
+    "type": "paper",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "2611.20378",
+    "type": "paper",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
+    "type": "release",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://huggingface.co/KORMo-VL/KORMo-Web-11B",
+    "type": "release",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.53.0",
+    "type": "release",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
+    "type": "release",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.2",
+    "type": "release",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "type": "blog",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://toss.tech/article/training-serving-skew",
+    "type": "blog",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://toss.tech/article/targeting-model-automation",
+    "type": "blog",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37262",
+    "type": "community",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50532191",
+    "type": "community",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50529612",
+    "type": "community",
+    "date": "2026-11-18"
+  },
+  {
+    "id": "2611.22838",
+    "type": "paper",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "2611.21920",
+    "type": "paper",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "2611.22509",
+    "type": "paper",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "2611.22597",
+    "type": "paper",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "2611.22334",
+    "type": "paper",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.919-beta",
+    "type": "release",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://huggingface.co/tencent/Hy4-flash",
+    "type": "release",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.2",
+    "type": "release",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.55.0",
+    "type": "release",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+    "type": "blog",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+    "type": "blog",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50540178",
+    "type": "community",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50549438",
+    "type": "community",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50543989",
+    "type": "community",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37359",
+    "type": "community",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37362",
+    "type": "community",
+    "date": "2026-11-19"
+  },
+  {
+    "id": "2611.24283",
+    "type": "paper",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "2611.23606",
+    "type": "paper",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "2611.23710",
+    "type": "paper",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "2611.23388",
+    "type": "paper",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "2611.24849",
+    "type": "paper",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.920-beta",
+    "type": "release",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://huggingface.co/briaai/RMBG-3.0",
+    "type": "release",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://huggingface.co/Edge0/Edge0-145B-NVFP4",
+    "type": "release",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.4",
+    "type": "release",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
+    "type": "release",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://huggingface.co/blog/moe-expert-streaming",
+    "type": "blog",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+    "type": "blog",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://www.anthropic.com/research/claude-black-hole-physics",
+    "type": "blog",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37415",
+    "type": "community",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50552424",
+    "type": "community",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50561508",
+    "type": "community",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50564159",
+    "type": "community",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "2611.30662",
+    "type": "paper",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "2611.28645",
+    "type": "paper",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "2611.29613",
+    "type": "paper",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "2611.30069",
+    "type": "paper",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "2611.26863",
+    "type": "paper",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "type": "release",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "type": "release",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta",
+    "type": "release",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
+    "type": "release",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+    "type": "release",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://huggingface.co/blog/harness-adapters-at-scale",
+    "type": "blog",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://huggingface.co/blog/agentic-evals",
+    "type": "blog",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://huggingface.co/blog/XijieGong/loop-behind-rethinking-where-extra-loops-pay-off-i",
+    "type": "blog",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://toss.tech/article/multi-task-learning-in-finance",
+    "type": "korea_blog",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50633922",
+    "type": "community",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50629962",
+    "type": "community",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50627340",
+    "type": "community",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50629231",
+    "type": "community",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37745",
+    "type": "community",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "2611.32590",
+    "type": "paper",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "2611.32855",
+    "type": "paper",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "2611.32125",
+    "type": "paper",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "2611.32439",
+    "type": "paper",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "2611.32918",
+    "type": "paper",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "type": "release",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://huggingface.co/KRAFTON/Raon-1-mini",
+    "type": "release",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta",
+    "type": "release",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
+    "type": "release",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+    "type": "release",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "type": "blog",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/ifood",
+    "type": "blog",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50635783",
+    "type": "community",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37749",
+    "type": "community",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50648823",
+    "type": "community",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50601280",
+    "type": "community",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37778",
+    "type": "community",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "2611.33653",
+    "type": "paper",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "2611.34436",
+    "type": "paper",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "2611.34083",
+    "type": "paper",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "2611.34402",
+    "type": "paper",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "2611.34579",
+    "type": "paper",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://huggingface.co/llamaindex/OCRia-nano-1",
+    "type": "release",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
+    "type": "release",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5",
+    "type": "release",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "type": "release",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "type": "blog",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://huggingface.co/blog/training-swarms",
+    "type": "blog",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "type": "blog",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50657265",
+    "type": "community",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37850",
+    "type": "community",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50660180",
+    "type": "community",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50652184",
+    "type": "community",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=37871",
+    "type": "community",
+    "date": "2026-11-27"
+  },
+  {
+    "id": "2611.41409",
+    "type": "paper",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "2611.40240",
+    "type": "paper",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "2611.40289",
+    "type": "paper",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "2611.41554",
+    "type": "paper",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "2611.40952",
+    "type": "paper",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "type": "release",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+    "type": "release",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta",
+    "type": "release",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "type": "release",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+    "type": "release",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "type": "blog",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "type": "blog",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/autofa",
+    "type": "blog",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50718402",
+    "type": "community",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50717029",
+    "type": "community",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38162",
+    "type": "community",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38118",
+    "type": "community",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "2612.02432",
+    "type": "paper",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "2612.01572",
+    "type": "paper",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "2612.00868",
+    "type": "paper",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "2611.41388",
+    "type": "paper",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "2612.01389",
+    "type": "paper",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://huggingface.co/Amazon-FMR/Ergo",
+    "type": "release",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+    "type": "release",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://huggingface.co/LumineResearch/Lumine2",
+    "type": "release",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
+    "type": "release",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmoweb2",
+    "type": "blog",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "type": "blog",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "type": "blog",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38206",
+    "type": "community",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50735572",
+    "type": "community",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50726701",
+    "type": "community",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50733215",
+    "type": "community",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50733838",
+    "type": "community",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "2612.03806",
+    "type": "paper",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2612.03359",
+    "type": "paper",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2612.03251",
+    "type": "paper",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2612.03302",
+    "type": "paper",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2612.04106",
+    "type": "paper",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+    "type": "release",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "type": "release",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+    "type": "release",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.0",
+    "type": "release",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+    "type": "release",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "type": "blog",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmo3",
+    "type": "blog",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://openai.com/index/how-we-measure-alignment",
+    "type": "blog",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50749376",
+    "type": "community",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50751970",
+    "type": "community",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50747624",
+    "type": "community",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50748168",
+    "type": "community",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38258",
+    "type": "community",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2612.10396",
+    "type": "paper",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "2612.09884",
+    "type": "paper",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "2612.10866",
+    "type": "paper",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "2612.11176",
+    "type": "paper",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "2612.08742",
+    "type": "paper",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta",
+    "type": "release",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "type": "release",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "type": "release",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+    "type": "release",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+    "type": "release",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/specter3",
+    "type": "blog",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://huggingface.co/blog/harness-adapters-for-all",
+    "type": "blog",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50806994",
+    "type": "community",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50810899",
+    "type": "community",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50810966",
+    "type": "community",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50805459",
+    "type": "community",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38596",
+    "type": "community",
+    "date": "2026-12-09"
+  }
+]
