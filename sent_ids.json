@@ -1238,5 +1238,80 @@
     "id": "https://news.hada.io/topic?id=38596",
     "type": "community",
     "date": "2026-12-09"
+  },
+  {
+    "id": "2612.12974",
+    "type": "paper",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "2612.13650",
+    "type": "paper",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "2612.09747",
+    "type": "paper",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "2612.00568",
+    "type": "paper",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "2612.09310",
+    "type": "paper",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "type": "release",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "type": "release",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+    "type": "release",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain==1.5.3",
+    "type": "release",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "https://huggingface.co/blog/recall-eval",
+    "type": "blog",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "type": "blog",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50823377",
+    "type": "community",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50826435",
+    "type": "community",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38624",
+    "type": "community",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38628",
+    "type": "community",
+    "date": "2026-12-10"
   }
 ]
