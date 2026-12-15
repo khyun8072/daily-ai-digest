@@ -1163,5 +1163,100 @@
     "id": "https://news.hada.io/topic?id=38853",
     "type": "community",
     "date": "2026-12-14"
+  },
+  {
+    "id": "2612.18101",
+    "type": "paper",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "2612.17611",
+    "type": "paper",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "2612.17676",
+    "type": "paper",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "2612.18476",
+    "type": "paper",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "2612.17862",
+    "type": "paper",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.933-beta",
+    "type": "release",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "type": "release",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+    "type": "release",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+    "type": "release",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "type": "release",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "type": "blog",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://openai.com/index/meet-skydive",
+    "type": "blog",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://tech.kakaopay.com/post/ai-output-trust-governance/",
+    "type": "blog",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50893169",
+    "type": "community",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50890109",
+    "type": "community",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50889013",
+    "type": "community",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38955",
+    "type": "community",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38952",
+    "type": "community",
+    "date": "2026-12-15"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38794",
+    "type": "community",
+    "date": "2026-12-15"
   }
 ]
