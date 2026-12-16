@@ -1258,5 +1258,100 @@
     "id": "https://news.hada.io/topic?id=38794",
     "type": "community",
     "date": "2026-12-15"
+  },
+  {
+    "id": "2612.22527",
+    "type": "paper",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "2612.21696",
+    "type": "paper",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "2612.21787",
+    "type": "paper",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "2612.22833",
+    "type": "paper",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "2612.17933",
+    "type": "paper",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta",
+    "type": "release",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain==1.7.0",
+    "type": "release",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai==1.8.10",
+    "type": "release",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+    "type": "release",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+    "type": "release",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "type": "blog",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://huggingface.co/blog/phonon-small",
+    "type": "blog",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://huggingface.co/blog/diffusersjs",
+    "type": "blog",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://toss.tech/article/securities-llm-gateway",
+    "type": "blog",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50911482",
+    "type": "community",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50903585",
+    "type": "community",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39017",
+    "type": "community",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39015",
+    "type": "community",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50906767",
+    "type": "community",
+    "date": "2026-12-16"
   }
 ]
