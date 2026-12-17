@@ -1,65 +1,5 @@
 [
   {
-    "id": "2611.16404",
-    "type": "paper",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "2611.16395",
-    "type": "paper",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "2611.16405",
-    "type": "paper",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "2611.15445",
-    "type": "paper",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "2611.16795",
-    "type": "paper",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "2611.14320",
-    "type": "paper",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-    "type": "release",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://github.com/huggingface/transformers/releases/tag/v5.23.0",
-    "type": "release",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-    "type": "community",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://operator0x.com/field-notes/qwen-conversation-state-space/",
-    "type": "community",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://github.com/ggml-org/ggml/releases/tag/v1.0.0",
-    "type": "community",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-    "type": "community",
-    "date": "2026-11-16"
-  },
-  {
     "id": "2611.17921",
     "type": "paper",
     "date": "2026-11-17"
@@ -1353,5 +1293,85 @@
     "id": "https://news.ycombinator.com/item?id=50906767",
     "type": "community",
     "date": "2026-12-16"
+  },
+  {
+    "id": "2612.24215",
+    "type": "paper",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "2612.22992",
+    "type": "paper",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "2612.20909",
+    "type": "paper",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "2612.23342",
+    "type": "paper",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "2612.24385",
+    "type": "paper",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://huggingface.co/blog/tokenizers-v1-release",
+    "type": "release",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://huggingface.co/LoyalAI/loyal-6gb",
+    "type": "release",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+    "type": "release",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+    "type": "release",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "type": "blog",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "type": "blog",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://toss.tech/article/securities-ml-platform",
+    "type": "korea",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50922922",
+    "type": "community",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50920909",
+    "type": "community",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39053",
+    "type": "community",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39060",
+    "type": "community",
+    "date": "2026-12-17"
   }
 ]
