@@ -1,75 +1,5 @@
 [
   {
-    "id": "2611.17921",
-    "type": "paper",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "2611.17814",
-    "type": "paper",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "2611.18482",
-    "type": "paper",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "2611.18516",
-    "type": "paper",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "2611.18244",
-    "type": "paper",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "type": "release",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.918-beta",
-    "type": "release",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
-    "type": "release",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "https://github.com/openai/openai-python/releases/tag/v3.52.0",
-    "type": "release",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "https://huggingface.co/blog/openrouter",
-    "type": "blog",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50513215",
-    "type": "community",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50507303",
-    "type": "community",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50520270",
-    "type": "community",
-    "date": "2026-11-17"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37237",
-    "type": "community",
-    "date": "2026-11-17"
-  },
-  {
     "id": "2611.20448",
     "type": "paper",
     "date": "2026-11-18"
@@ -1373,5 +1303,90 @@
     "id": "https://news.hada.io/topic?id=39060",
     "type": "community",
     "date": "2026-12-17"
+  },
+  {
+    "id": "2612.26040",
+    "type": "paper",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "2612.26106",
+    "type": "paper",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "2612.26242",
+    "type": "paper",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "2612.25649",
+    "type": "paper",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "2612.26162",
+    "type": "paper",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "type": "release",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.936-beta",
+    "type": "release",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+    "type": "release",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai==1.8.11",
+    "type": "release",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+    "type": "release",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "type": "blog",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "type": "blog",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "type": "blog",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39137",
+    "type": "community",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39147",
+    "type": "community",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50938868",
+    "type": "community",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50938821",
+    "type": "community",
+    "date": "2026-12-18"
   }
 ]
