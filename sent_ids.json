@@ -1,250 +1,5 @@
 [
   {
-    "id": "2611.20448",
-    "type": "paper",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "2611.20721",
-    "type": "paper",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "2611.20758",
-    "type": "paper",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "2611.20771",
-    "type": "paper",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "2611.20378",
-    "type": "paper",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
-    "type": "release",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://huggingface.co/KORMo-VL/KORMo-Web-11B",
-    "type": "release",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://github.com/openai/openai-python/releases/tag/v3.53.0",
-    "type": "release",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
-    "type": "release",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.2",
-    "type": "release",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "type": "blog",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://toss.tech/article/training-serving-skew",
-    "type": "blog",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://toss.tech/article/targeting-model-automation",
-    "type": "blog",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37262",
-    "type": "community",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50532191",
-    "type": "community",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50529612",
-    "type": "community",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "2611.22838",
-    "type": "paper",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "2611.21920",
-    "type": "paper",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "2611.22509",
-    "type": "paper",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "2611.22597",
-    "type": "paper",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "2611.22334",
-    "type": "paper",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.919-beta",
-    "type": "release",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://huggingface.co/tencent/Hy4-flash",
-    "type": "release",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.2",
-    "type": "release",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://github.com/openai/openai-python/releases/tag/v3.55.0",
-    "type": "release",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-    "type": "blog",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-    "type": "blog",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50540178",
-    "type": "community",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50549438",
-    "type": "community",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50543989",
-    "type": "community",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37359",
-    "type": "community",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37362",
-    "type": "community",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "2611.24283",
-    "type": "paper",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "2611.23606",
-    "type": "paper",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "2611.23710",
-    "type": "paper",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "2611.23388",
-    "type": "paper",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "2611.24849",
-    "type": "paper",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.920-beta",
-    "type": "release",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://huggingface.co/briaai/RMBG-3.0",
-    "type": "release",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://huggingface.co/Edge0/Edge0-145B-NVFP4",
-    "type": "release",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.4",
-    "type": "release",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
-    "type": "release",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://huggingface.co/blog/moe-expert-streaming",
-    "type": "blog",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-    "type": "blog",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://www.anthropic.com/research/claude-black-hole-physics",
-    "type": "blog",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37415",
-    "type": "community",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50552424",
-    "type": "community",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50561508",
-    "type": "community",
-    "date": "2026-11-20"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50564159",
-    "type": "community",
-    "date": "2026-11-20"
-  },
-  {
     "id": "2611.30662",
     "type": "paper",
     "date": "2026-11-25"
@@ -1388,5 +1143,100 @@
     "id": "https://news.ycombinator.com/item?id=50938821",
     "type": "community",
     "date": "2026-12-18"
+  },
+  {
+    "id": "2612.27420",
+    "type": "paper",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "2612.27628",
+    "type": "paper",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "2612.25623",
+    "type": "paper",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "2612.22932",
+    "type": "paper",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "2612.21345",
+    "type": "paper",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "2612.28714",
+    "type": "paper",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "2612.28037",
+    "type": "paper",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+    "type": "release",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+    "type": "release",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "type": "release",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "type": "release",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "type": "release",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "type": "blog",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://huggingface.co/blog/smolswarm",
+    "type": "blog",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50940325",
+    "type": "community",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50956530",
+    "type": "community",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50952276",
+    "type": "community",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50958326",
+    "type": "community",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50891904",
+    "type": "community",
+    "date": "2026-12-21"
   }
 ]
