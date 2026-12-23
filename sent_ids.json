@@ -1338,5 +1338,95 @@
     "id": "https://news.ycombinator.com/item?id=50997945",
     "type": "community",
     "date": "2026-12-22"
+  },
+  {
+    "id": "2612.33820",
+    "type": "paper",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.32363",
+    "type": "paper",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.33336",
+    "type": "paper",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.34300",
+    "type": "paper",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "2612.33476",
+    "type": "paper",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta",
+    "type": "release",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+    "type": "release",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+    "type": "release",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+    "type": "release",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+    "type": "release",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "type": "blog",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+    "type": "blog",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://openai.com/index/openai-safety-cases-update",
+    "type": "blog",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51009503",
+    "type": "community",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51013783",
+    "type": "community",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39470",
+    "type": "community",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51000756",
+    "type": "community",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50999227",
+    "type": "community",
+    "date": "2026-12-23"
   }
 ]
