@@ -1428,5 +1428,90 @@
     "id": "https://news.ycombinator.com/item?id=50999227",
     "type": "community",
     "date": "2026-12-23"
+  },
+  {
+    "id": "2612.35836",
+    "type": "paper",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "2612.37124",
+    "type": "paper",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "2612.36146",
+    "type": "paper",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "2612.36063",
+    "type": "paper",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "2612.36316",
+    "type": "paper",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "type": "release",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+    "type": "release",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta",
+    "type": "release",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic==1.9.3",
+    "type": "release",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+    "type": "release",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://openai.com/index/chatgpt-financial-services-updates",
+    "type": "blog",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://www.anthropic.com/research/aligning-claude",
+    "type": "blog",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51022963",
+    "type": "community",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39545",
+    "type": "community",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51025904",
+    "type": "community",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51022703",
+    "type": "community",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51025260",
+    "type": "community",
+    "date": "2026-12-24"
   }
 ]
