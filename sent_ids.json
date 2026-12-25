@@ -1513,5 +1513,90 @@
     "id": "https://news.ycombinator.com/item?id=51025260",
     "type": "community",
     "date": "2026-12-24"
+  },
+  {
+    "id": "2612.39298",
+    "type": "paper",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2612.38114",
+    "type": "paper",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2612.37843",
+    "type": "paper",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2612.38192",
+    "type": "paper",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "2612.38796",
+    "type": "paper",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://huggingface.co/FermionResearch/Neutrino-2",
+    "type": "release",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+    "type": "release",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://huggingface.co/tencent/Hy4.1-flash",
+    "type": "release",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B",
+    "type": "release",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://huggingface.co/zai-org/GLM-5.4",
+    "type": "release",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "type": "blog",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://openai.com/index/animating-worlds",
+    "type": "blog",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51014394",
+    "type": "community",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50991550",
+    "type": "community",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51036170",
+    "type": "community",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51030851",
+    "type": "community",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51039208",
+    "type": "community",
+    "date": "2026-12-25"
   }
 ]
