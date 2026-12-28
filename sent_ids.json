@@ -1,270 +1,5 @@
 [
   {
-    "id": "2611.30662",
-    "type": "paper",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "2611.28645",
-    "type": "paper",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "2611.29613",
-    "type": "paper",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "2611.30069",
-    "type": "paper",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "2611.26863",
-    "type": "paper",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "type": "release",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
-    "type": "release",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta",
-    "type": "release",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
-    "type": "release",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-    "type": "release",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://huggingface.co/blog/harness-adapters-at-scale",
-    "type": "blog",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://huggingface.co/blog/agentic-evals",
-    "type": "blog",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://huggingface.co/blog/XijieGong/loop-behind-rethinking-where-extra-loops-pay-off-i",
-    "type": "blog",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://toss.tech/article/multi-task-learning-in-finance",
-    "type": "korea_blog",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50633922",
-    "type": "community",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50629962",
-    "type": "community",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50627340",
-    "type": "community",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50629231",
-    "type": "community",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37745",
-    "type": "community",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "2611.32590",
-    "type": "paper",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "2611.32855",
-    "type": "paper",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "2611.32125",
-    "type": "paper",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "2611.32439",
-    "type": "paper",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "2611.32918",
-    "type": "paper",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "type": "release",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://huggingface.co/KRAFTON/Raon-1-mini",
-    "type": "release",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta",
-    "type": "release",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
-    "type": "release",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-    "type": "release",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "type": "blog",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/ifood",
-    "type": "blog",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50635783",
-    "type": "community",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37749",
-    "type": "community",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50648823",
-    "type": "community",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50601280",
-    "type": "community",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37778",
-    "type": "community",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "2611.33653",
-    "type": "paper",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "2611.34436",
-    "type": "paper",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "2611.34083",
-    "type": "paper",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "2611.34402",
-    "type": "paper",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "2611.34579",
-    "type": "paper",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://huggingface.co/llamaindex/OCRia-nano-1",
-    "type": "release",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
-    "type": "release",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5",
-    "type": "release",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-    "type": "release",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "type": "blog",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://huggingface.co/blog/training-swarms",
-    "type": "blog",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "type": "blog",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50657265",
-    "type": "community",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37850",
-    "type": "community",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50660180",
-    "type": "community",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50652184",
-    "type": "community",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "https://news.hada.io/topic?id=37871",
-    "type": "community",
-    "date": "2026-11-27"
-  },
-  {
     "id": "2611.41409",
     "type": "paper",
     "date": "2026-12-02"
@@ -1598,5 +1333,120 @@
     "id": "https://news.ycombinator.com/item?id=51039208",
     "type": "community",
     "date": "2026-12-25"
+  },
+  {
+    "id": "2612.35210",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "2612.40698",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51062875",
+    "type": "community",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51046440",
+    "type": "community",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "2612.33328",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+    "type": "release",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39609",
+    "type": "community",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "2612.41137",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "2612.35385",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+    "type": "release",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://huggingface.co/blog/litert-community/muse-glimmer-1p5-in-litertlm",
+    "type": "blog",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "2612.34193",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "2612.37646",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "2612.39255",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "2612.37744",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "2612.35151",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://huggingface.co/jasperan/tool-output-reranker",
+    "type": "release",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+    "type": "release",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "type": "release",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
+    "type": "blog",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51062162",
+    "type": "community",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51050669",
+    "type": "community",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51000025",
+    "type": "community",
+    "date": "2026-12-28"
   }
 ]
