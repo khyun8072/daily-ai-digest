@@ -1448,5 +1448,85 @@
     "id": "https://news.ycombinator.com/item?id=51000025",
     "type": "community",
     "date": "2026-12-28"
+  },
+  {
+    "id": "2612.40121",
+    "type": "paper",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "2612.40566",
+    "type": "paper",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "2612.40880",
+    "type": "paper",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "2612.40534",
+    "type": "paper",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "2612.39602",
+    "type": "paper",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "2612.32252",
+    "type": "paper",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "https://huggingface.co/vllm-sr/mobius-1-flash",
+    "type": "release",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+    "type": "release",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "https://huggingface.co/SamModelLab/bina-embed-en-12m",
+    "type": "release",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "https://huggingface.co/basically-ai/Pebble-1.5",
+    "type": "release",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "https://toss.tech/article/paper-zero-6",
+    "type": "blog",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39901",
+    "type": "community",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39883",
+    "type": "community",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51086720",
+    "type": "community",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51080837",
+    "type": "community",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51080492",
+    "type": "community",
+    "date": "2026-12-29"
   }
 ]
