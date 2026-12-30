@@ -1528,5 +1528,85 @@
     "id": "https://news.ycombinator.com/item?id=51080492",
     "type": "community",
     "date": "2026-12-29"
+  },
+  {
+    "id": "2612.44000",
+    "type": "paper",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "2612.44931",
+    "type": "paper",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "2612.43014",
+    "type": "paper",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "2612.44477",
+    "type": "paper",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "2612.43259",
+    "type": "paper",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+    "type": "release",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://huggingface.co/local-inference-lab/bge-reranker-v2-m3-FLARE",
+    "type": "release",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "type": "release",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+    "type": "release",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://huggingface.co/blog/prabhatkr/agent-handoff-bfcl-live",
+    "type": "blog",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://huggingface.co/blog/krisbailey/hyper-granular-moe-experts-enable-better-pruning",
+    "type": "blog",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51105330",
+    "type": "community",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51104011",
+    "type": "community",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51106023",
+    "type": "community",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39896",
+    "type": "community",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39919",
+    "type": "community",
+    "date": "2026-12-30"
   }
 ]
