@@ -1608,5 +1608,95 @@
     "id": "https://news.hada.io/topic?id=39919",
     "type": "community",
     "date": "2026-12-30"
+  },
+  {
+    "id": "2612.46318",
+    "type": "paper",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "2612.46070",
+    "type": "paper",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "2612.46346",
+    "type": "paper",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "2612.46155",
+    "type": "paper",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "2612.45640",
+    "type": "paper",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta",
+    "type": "release",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://huggingface.co/ridloabelian/gte-multilingual-base-ONNX",
+    "type": "release",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://huggingface.co/Kreflux-AI/Kreflux-Reward-27B",
+    "type": "release",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+    "type": "release",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+    "type": "release",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://huggingface.co/blog/ToluClassics/paper-reproduction-the-surprising-effectiveness-of",
+    "type": "blog",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://huggingface.co/blog/Hoyant-Su/one-986m-drafter-for-stock-vllm-and-sglang-zero-pa",
+    "type": "blog",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://huggingface.co/blog/qmonaventures/llama-server-throughput-two-amd-gpus",
+    "type": "blog",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51125566",
+    "type": "community",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51119124",
+    "type": "community",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51114459",
+    "type": "community",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51121955",
+    "type": "community",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=39967",
+    "type": "community",
+    "date": "2026-12-31"
   }
 ]
