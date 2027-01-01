@@ -1698,5 +1698,90 @@
     "id": "https://news.hada.io/topic?id=39967",
     "type": "community",
     "date": "2026-12-31"
+  },
+  {
+    "id": "2612.48404",
+    "type": "paper",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2612.48268",
+    "type": "paper",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2612.47471",
+    "type": "paper",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2612.48794",
+    "type": "paper",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "2612.48743",
+    "type": "paper",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1",
+    "type": "release",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+    "type": "release",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://huggingface.co/riverai-org/River-1-Base",
+    "type": "release",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://huggingface.co/dilab-cau-llm/KRong-Embedding-v1",
+    "type": "release",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://huggingface.co/blog/ridloabelian/gte-multilingual-base-onnx-mlx-4bit-edge",
+    "type": "blog",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://huggingface.co/blog/agentic-resource-discovery",
+    "type": "blog",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://huggingface.co/blog/RightNowAI/vllm-vs-sglang-vs-tensorrt-llm",
+    "type": "blog",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51129845",
+    "type": "community",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51132881",
+    "type": "community",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51133672",
+    "type": "community",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=51132311",
+    "type": "community",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "https://news.hada.io/topic?id=40022",
+    "type": "community",
+    "date": "2027-01-01"
   }
 ]
